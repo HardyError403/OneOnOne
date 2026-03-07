@@ -51,7 +51,3 @@ Use this as a quick reference during gameplay.
 - **Remove Status** is essential against Fire stacking strategies.
 
 ---
-
-If you want, I can also make a **color-coded, icon-enhanced version** of this `skill_instructions.md` so it looks like a mini game manual instead of plain text. That would make it even more fun for players to read.  
-
-Do you want me to make that upgraded version?
